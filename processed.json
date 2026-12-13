@@ -1,0 +1,552 @@
+{
+  "1a26bd7981eaaf1b": {
+    "status": "added",
+    "classification": {
+      "is_confirmed_reservation": true,
+      "source": "Booking.com",
+      "booking_id": "5123631300",
+      "guest_name": "Olga Shumkova",
+      "checkin_date": "2027-01-01",
+      "checkout_date": "2027-01-02",
+      "room_type": null,
+      "guests_count": 3,
+      "notes": "Guest message asking to confirm heating in the room and requesting it be turned on before arrival."
+    },
+    "eventId": "j30731dq4ba3v01t1s7hjcrfao"
+  },
+  "1a26e7ed862a82b4": {
+    "status": "added",
+    "classification": {
+      "is_confirmed_reservation": true,
+      "source": "Agoda",
+      "booking_id": "734276763",
+      "guest_name": "RAQUEL MUNOZ CASTRO",
+      "checkin_date": "2026-12-26",
+      "checkout_date": "2026-12-27",
+      "room_type": "Triple Standard",
+      "guests_count": 3,
+      "notes": "Prepaid booking confirmation. 2 Adults, 1 Child (age 15). Breakfast and free WiFi included. Cancellation free before December 25, 2026."
+    },
+    "eventId": "dm82kio33b7vdrmv9k79nd8e20"
+  },
+  "1a26ec53c6c2f2cb": {
+    "status": "added",
+    "classification": {
+      "is_confirmed_reservation": true,
+      "source": "Agoda",
+      "booking_id": "734294295",
+      "guest_name": "Emilien Rigault",
+      "checkin_date": "2027-01-16",
+      "checkout_date": "2027-01-18",
+      "room_type": "Twin - 2 Beds Room",
+      "guests_count": 2,
+      "notes": "Prepaid booking confirmation for Bassatine Skoura (Property ID 69824304), Skoura, Morocco. Free WiFi included. Free cancellation before January 15, 2027."
+    },
+    "eventId": "agbidc06bqf3kmg8akrcklfv9c"
+  },
+  "1a27080a148928d1": {
+    "status": "pending",
+    "classification": {
+      "status": "pending_confirmation",
+      "source": "Direct",
+      "booking_id": null,
+      "guest_name": "ahmed elhouach",
+      "checkin_date": "2027-03-28",
+      "checkout_date": "2027-03-29",
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Direct email requesting confirmation of 8 rooms in allotment for reference MARGRO, 28-03-2027 to 29-03-2027. Owner must reply to confirm."
+    }
+  },
+  "1a24cdbd3347188d": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Google Business Profile",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Google Business Profile performance report for November 2026; not a reservation email."
+    }
+  },
+  "1a24f93a3a1a922d": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Direct",
+      "booking_id": null,
+      "guest_name": "Elodie",
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Travel agency email about invoice numbers and a vague reference to a room request for March with no concrete dates; not a booking request."
+    }
+  },
+  "1a24fbfcc1651f32": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Booking.com",
+      "booking_id": "5732942523",
+      "guest_name": "Tamas Sajo",
+      "checkin_date": "2026-12-07",
+      "checkout_date": "2026-12-08",
+      "room_type": null,
+      "guests_count": 17,
+      "notes": "Guest message via Booking.com asking about arrival time and dinner request; not a new booking notification."
+    }
+  },
+  "1a24fd8832d2536d": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Booking.com",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Booking.com reminder about 2 unread guest messages, not a booking notification."
+    }
+  },
+  "1a250426c9739403": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Booking.com",
+      "booking_id": "5732942523",
+      "guest_name": "Tamas Sajo",
+      "checkin_date": "2026-12-07",
+      "checkout_date": "2026-12-08",
+      "room_type": null,
+      "guests_count": 17,
+      "notes": "Guest chat message about dietary preferences (no vegetarians, no allergies), not a new booking or cancellation."
+    }
+  },
+  "1a2504689d9730b8": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Booking.com",
+      "booking_id": "6139385337",
+      "guest_name": "Ana Diaz Borro",
+      "checkin_date": "2026-12-22",
+      "checkout_date": "2026-12-23",
+      "room_type": null,
+      "guests_count": 4,
+      "notes": "Guest message via Booking.com requesting bed configuration (two double beds or one double + two singles) for existing reservation; not a new booking notification."
+    }
+  },
+  "1a2512450c03e009": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Unknown",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Mailsuite tracking/revival notification about an old email thread; not a booking request or cancellation."
+    }
+  },
+  "1a254fbd8d910ceb": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Airbnb",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Marketing email inviting host to a webinar about Airbnb Days campaign; not a booking."
+    }
+  },
+  "1a254fdbecf7820b": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Booking.com",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Booking.com reminder about 4 unread guest messages, not a booking notification."
+    }
+  },
+  "1a257684a4b81198": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Agoda",
+      "booking_id": "1087059866",
+      "guest_name": "Stephane Lambert",
+      "checkin_date": "2026-12-09",
+      "checkout_date": "2026-12-11",
+      "room_type": "Double Room",
+      "guests_count": 2,
+      "notes": "Agoda guest chat inquiry asking for local recommendations, not a new booking notification."
+    }
+  },
+  "1a25776f66b0f892": {
+    "status": "added",
+    "classification": {
+      "status": "confirmed",
+      "source": "Agoda",
+      "booking_id": "1087059866",
+      "guest_name": "Stephane Lambert",
+      "checkin_date": "2026-12-09",
+      "checkout_date": "2026-12-11",
+      "room_type": "Double Room",
+      "guests_count": 2,
+      "notes": "Prepaid booking confirmation from Agoda for Bassatine Skoura; includes breakfast and free WiFi."
+    },
+    "eventId": "3bg38vhpo30plse5var2fiu5h8"
+  },
+  "1a2578e9e8fecdaf": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Agoda",
+      "booking_id": "1087059866",
+      "guest_name": "Stephane Lambert",
+      "checkin_date": "2026-12-09",
+      "checkout_date": "2026-12-11",
+      "room_type": "Double Room",
+      "guests_count": 2,
+      "notes": "Agoda guest chat message/inquiry about local activities, not a new booking notification"
+    }
+  },
+  "1a25abdec55e9c65": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Agoda",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Marketing/availability reminder from Agoda Supply Team, not a booking notification."
+    }
+  },
+  "1a25b2e993e32e11": {
+    "status": "pending",
+    "classification": {
+      "status": "pending_confirmation",
+      "source": "Direct",
+      "booking_id": "MARGRO",
+      "guest_name": null,
+      "checkin_date": "2027-03-28",
+      "checkout_date": "2027-03-29",
+      "room_type": null,
+      "guests_count": null,
+      "notes": "French email from Atlas Outdoor requesting confirmation of 8 rooms in allotment under ref MARGRO; not an OTA, requires manual confirmation."
+    }
+  },
+  "1a25b66cba35dd2e": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Airbnb",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Marketing/newsletter email from Airbnb.org about emergency housing stories; not a booking notification."
+    }
+  },
+  "1a25bfaa7a7e7f58": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Booking.com",
+      "booking_id": "6339267834",
+      "guest_name": "Beatriz Diez Román",
+      "checkin_date": "2026-12-10",
+      "checkout_date": "2026-12-11",
+      "room_type": null,
+      "guests_count": 9,
+      "notes": "Guest message via Booking.com asking about dinner for 10 people; not a new booking notification."
+    }
+  },
+  "1a25c39a6b1234a5": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Booking.com",
+      "booking_id": "6339267834",
+      "guest_name": "Beatriz Diez Román",
+      "checkin_date": "2026-12-10",
+      "checkout_date": "2026-12-11",
+      "room_type": null,
+      "guests_count": 9,
+      "notes": "Guest chat message confirming dinner, not a new booking or cancellation."
+    }
+  },
+  "1a25c48f655a13f7": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Booking.com",
+      "booking_id": "6339267834",
+      "guest_name": "Beatriz Diez Román",
+      "checkin_date": "2026-12-10",
+      "checkout_date": "2026-12-11",
+      "room_type": null,
+      "guests_count": 9,
+      "notes": "Guest chat message via Booking.com regarding room/person count and a colleague arriving first with luggage; not a new booking notification."
+    }
+  },
+  "1a25f10280f11048": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Agoda",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Marketing/competitor insights email from Agoda, not a booking notification."
+    }
+  },
+  "1a25f29fd5003ba6": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Direct",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Marketing/sales pitch for AI WhatsApp concierge service, not a booking request."
+    }
+  },
+  "1a25f4c3394a6100": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Booking.com",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Booking.com reminder about 3 unread guest messages, not a booking notification."
+    }
+  },
+  "1a2601f3488983f6": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Unknown",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Security newsletter from n8n, unrelated to hotel reservations."
+    }
+  },
+  "1a2601f432bce1c1": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Unknown",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Delivery failure notification; not a reservation email."
+    }
+  },
+  "1a2601fc7ee6b380": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Google Business Profile",
+      "booking_id": null,
+      "guest_name": "Zineb Salssabil",
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Google review notification (5-star review), not a reservation."
+    }
+  },
+  "1a2644359428b1fa": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Unknown",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Marketing/promotional email from MastroCRM sales, not a reservation."
+    }
+  },
+  "1a2647912de08b43": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Direct",
+      "booking_id": null,
+      "guest_name": "Laurence Godon",
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Email asks for registration form and pricing for a future trip/stage; no concrete booking request or dates."
+    }
+  },
+  "1a26508b0acf04f5": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Agoda",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Marketing/availability reminder from Agoda Supply Team, not a booking notification."
+    }
+  },
+  "1a2661c1eda27487": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Unknown",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "LinkedIn job recruitment marketing email, unrelated to hotel reservations"
+    }
+  },
+  "1a26a28e601ed16b": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Unknown",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Google Play account/purchase verification announcement, unrelated to hotel reservations."
+    }
+  },
+  "1a26a30ef06c0040": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Agoda",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Marketing/availability reminder from Agoda Supply Team, not a booking notification."
+    }
+  },
+  "1a26d2f38fcc676d": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Unknown",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "GitHub authentication code email, unrelated to hotel reservations."
+    }
+  },
+  "1a26d2f55aa538b8": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Unknown",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Delivery failure notification for a blocked message to noreply@github.com; unrelated to any reservation."
+    }
+  },
+  "1a26db9de9d820e4": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Google Business Profile",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Google Business Profile review notification email, not a reservation."
+    }
+  },
+  "1a26eac2033b27a9": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Booking.com",
+      "booking_id": null,
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Booking.com reminder about 3 unread guest messages, not a booking notification."
+    }
+  },
+  "1a270aff80bc1974": {
+    "status": "skipped",
+    "classification": {
+      "status": "other",
+      "source": "Unknown",
+      "booking_id": "97609935",
+      "guest_name": null,
+      "checkin_date": null,
+      "checkout_date": null,
+      "room_type": null,
+      "guests_count": null,
+      "notes": "Forwarded Beds24 notification about a new booking, but no concrete check-in date provided; also a system credit warning, not a direct OTA booking email."
+    }
+  }
+}

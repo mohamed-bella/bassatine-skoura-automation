@@ -1,7 +1,2 @@
 node_modules/
 .env
-token.json
-processed.json
-weekly_report_state.json
-wa_auth/
-*.apps.googleusercontent.com.json
