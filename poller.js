@@ -16,6 +16,7 @@ const state = require("./state");
 const db = require("./db");
 const { sendOwnerMessage } = require("./whatsapp");
 const { checkWeeklyReport } = require("./weekly-report");
+const { checkDailyDigest } = require("./daily-digest");
 
 const SCOPES = [
   "https://www.googleapis.com/auth/gmail.readonly",
@@ -23,8 +24,26 @@ const SCOPES = [
 ];
 
 const CALENDAR_ID = process.env.CALENDAR_ID || "primary";
-const POLL_INTERVAL_MS = Number(process.env.POLL_INTERVAL_MS || 60000);
 const LOOKBACK_DAYS = Number(process.env.LOOKBACK_DAYS || 1);
+
+// Accepts plain milliseconds ("60000") or a shorthand duration ("30s", "5m", "1h", "2h").
+function parseDuration(value, fallbackMs) {
+  if (!value) return fallbackMs;
+
+  const match = String(value).trim().match(/^(\d+(?:\.\d+)?)(ms|s|m|h)?$/i);
+  if (!match) {
+    console.error(`Invalid duration "${value}", falling back to ${fallbackMs}ms`);
+    return fallbackMs;
+  }
+
+  const amount = parseFloat(match[1]);
+  const unit = (match[2] || "ms").toLowerCase();
+  const unitMs = { ms: 1, s: 1000, m: 60000, h: 3600000 }[unit];
+
+  return amount * unitMs;
+}
+
+const POLL_INTERVAL_MS = parseDuration(process.env.POLL_INTERVAL || process.env.POLL_INTERVAL_MS, 60000);
 
 function decodeBase64Url(data) {
   return Buffer.from(data, "base64").toString("utf8");
@@ -244,19 +263,7 @@ async function handleConfirmed(calendar, classification, seen, messageId, thread
       threadId
     );
 
-    await sendOwnerMessage(
-      [
-        "New reservation confirmed!",
-        `Guest: ${classification.guest_name || "n/a"}`,
-        `Source: ${classification.source || "n/a"}`,
-        classification.booking_id ? `Booking ID: ${classification.booking_id}` : null,
-        `Check-in: ${checkinDate}`,
-        `Check-out: ${checkoutDate}`,
-        classification.room_type ? `Room: ${classification.room_type}` : null,
-      ]
-        .filter(Boolean)
-        .join("\n")
-    );
+    // owner is notified by daily-digest.js (morning digest + hourly updates)
 
     seen[messageId] = { status: "added", classification, eventId };
   } catch (err) {
@@ -463,6 +470,7 @@ async function pollCycle(gmail, calendar, seen) {
   await pollOnce(gmail, calendar, seen);
   await checkPendingConfirmations(gmail, calendar);
   await checkWeeklyReport();
+  await checkDailyDigest().catch((err) => console.error("[daily-digest] failed:", err.message));
 }
 
 async function main() {
@@ -486,7 +494,11 @@ async function main() {
   }, POLL_INTERVAL_MS);
 }
 
-main().catch((err) => {
-  console.error("Fatal:", err.message);
-  process.exit(1);
-});
+if (require.main === module) {
+  main().catch((err) => {
+    console.error("Fatal:", err.message);
+    process.exit(1);
+  });
+}
+
+module.exports = { processMessage, SCOPES, CALENDAR_ID };
